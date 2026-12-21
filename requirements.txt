@@ -1,14 +1,1 @@
-blinker==1.9.0
-bokeh==3.4.3
-brotlipy==0.7.0
-certifi==2021.10.8
-cffi==1.15.1
-cryptography>=36.0.0
-click==8.1.7
-colorama==0.4.6
-Flask==2.2.0
-geopandas==0.12.0
-pandas==2.2.3
-requests==2.31.0
-fiona==1.8.21
-
+Flask>=3.0,<4

@@ -1,0 +1,70 @@
+.dc-chart g.row text {
+  fill: black;
+}
+
+#map {
+  width: 100%;
+  height: 472px;
+}
+
+#data-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 6px;
+}
+
+#data-table th,
+#data-table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: center;
+}
+
+#data-table th {
+  background-color: #f4f4f4;
+  font-weight: bold;
+}
+
+.table-note {
+  margin: 0;
+}
+
+.reset-link {
+  margin-right: 15px;
+}
+
+.leaflet-control-layers {
+  background-color: rgba(255, 255, 255, 0.8); /* Semi-transparent for layer control */
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.info.legend {
+  background-color: rgba(255, 255, 255, 0.8); /* Semi-transparent for legend */
+  padding: 10px;
+  border-radius: 5px;
+  font-size: 12px;
+  line-height: 1.5;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+}
+
+.info.legend h4 {
+  margin: 0 0 6px;
+  font-size: 13px;
+}
+
+.legend-row {
+  display: flex;
+  align-items: center;
+}
+
+.legend-swatch {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  margin-right: 10px;
+}
+
+#load-error {
+  margin-top: 10px;
+}
